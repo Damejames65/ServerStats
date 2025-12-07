@@ -18,3 +18,5 @@ A bash script to analyse basic server performance stats.
     ```
     ssh user@192.168.163.129 'bash /home/user/Desktop/server-stats.sh'
     ```
+
+Linking to the project https://roadmap.sh/projects/server-stats
